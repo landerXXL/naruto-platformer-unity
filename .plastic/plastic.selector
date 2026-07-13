@@ -1,0 +1,4 @@
+repository "narutoooooo/narutoooooo@6872793626075@cloud"
+  path "/"
+    br "/main"
+    co "/main"
